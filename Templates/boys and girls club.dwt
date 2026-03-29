@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>The Getty Foundation</title>
+<!-- TemplateEndEditable -->
+<link href="file:///C|/Users/colmu/OneDrive/Desktop/WIP/Museum-DW23-RF/museum/museum-styles.css" rel="stylesheet" type="text/css">
+<!-- TemplateBeginEditable name="head" -->
+<!-- TemplateEndEditable -->
+</head>
+
+<body>
+<header>
+  <nav>
+    <p>Home</p>
+    <p>Personal Development</p>
+    <p>Summer Tutoring</p>
+    <p>Overnight Adventures</p>
+    <p>VolunTeen Enrichment</p>
+    <p>Career Mentoring</p>
+  </nav>
+<img src="../images/club-logo.png" width="500" height="215" alt="The Getty Foundation"/></header>
+<div id="page-content">
+<section id="main-copy"></section>
+  <section id="sidebar"></section>
+</div>
+<footer>Site design by Against The Clock, Inc.</footer>
+</body>
+</html>

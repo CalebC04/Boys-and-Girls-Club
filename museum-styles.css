@@ -1,0 +1,156 @@
+@charset "utf-8";
+header {
+    background-color: #FFF;
+    padding: 10px;
+    width: 930px;
+    margin-top: 0px;
+    margin-right: auto;
+    margin-bottom: 0px;
+    margin-left: auto;
+    overflow: auto; /* ADD THIS LINE to contain the floated nav */
+}
+
+footer {
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    box-shadow: 0px 0px;
+    float: left;
+    color: #000000;
+}
+#page-content {
+    width: 950px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    border-top: 8px solid #00AEEF;
+}
+nav {
+    padding-top: 80px;      /* Increase this to push the menu down to align with the logo */
+    padding-bottom: 0px;
+    padding-left: 0px;
+    text-align: right;
+    width: 300px;           /* INCREASE THIS to prevent text from being cut off */
+    padding-right: 0px;
+    margin-bottom: 0px;
+    line-height: 15px;      /* INCREASE THIS to space out the links vertically */
+    float: right;
+    font: sans-serif;
+}
+
+nav a {
+    font-family: "Arial Black", "Arial Bold", Gadget, sans-serif;
+    font-size: 17px;         /* Adjust this size to match your design */
+    color: #00AEEF;          /* This matches the blue border-top in your CSS */
+    text-decoration: none;
+    font-weight: 900;        /* Ensures the heaviest weight is used */
+    display: block;          /* Keeps them stacked as shown in the image */
+    line-height: 1.2;        /* Adjusts vertical spacing between links */
+}
+
+#main-copy {
+    width: 500px;
+    min-height: 200px;
+    margin-right: 50px;
+    padding-top: 20px;
+    padding-right: 20px;
+    padding-bottom: 20px;
+    padding-left: 20px;
+    float: left;
+    background-color: rgba(255,255,255,1.00);
+}
+#sidebar {
+    width: 290px;
+    float: right;
+    background-repeat: no-repeat;
+    padding-top: 10px;
+    padding-right: 30px;
+    padding-left: 30px;
+    padding-bottom: 30px;
+    min-height: 200px;
+    background-position: center bottom;
+    max-height: none;
+    background-color: rgba(248,248,248,1.00);
+}
+body {
+    margin: 0px;
+    padding: 0px;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: "Gill Sans", "Gill Sans MT", "Myriad Pro", "DejaVu Sans Condensed", Helvetica, Arial, sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 22px;
+    background-image: url(images/ClubBackground-unsplash.jpg);
+    background-repeat: no-repeat;
+}
+h1 {
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    color: rgba(191,30,45,1.00);
+    font-size: 30px;
+}
+h2 {
+    margin-top: 30px;
+    margin-bottom: 5px;
+    font-size: 24px;
+    color: rgba(0,0,0,1.00);
+}
+h3 {
+    margin-top: 0px;
+    margin-bottom: 15px;
+    font-style: italic;
+    font-weight: 400;
+}
+p {
+    margin-top: 0px;
+    margin-bottom: 10px;
+}
+a {
+    color: rgba(0,174,239,1.00);
+    font-weight: bold;
+    text-decoration: none;
+}
+a:hover {
+    color: #BF1E2D;
+}
+figure {
+    width: 300px;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    float: right;
+}
+figcaption {
+    font-style: italic;
+    font-size: 14px;
+    line-height: 17px;
+    text-align: right;
+}
+#main-copy figure img {
+    width: 300px;
+    margin-top: 15px;
+    height: auto;
+}
+#sidebar p {
+    text-align: center;
+    padding-bottom: 5px;
+}
+#sidebar h2 {
+    margin-top: 0px;
+    margin-bottom: 10px;
+    text-align: center;
+    border-bottom-style: solid;
+    border-bottom-width: thin;
+    color: rgba(0,0,0,1.00);
+}
+nav p {
+    margin-top: 15px;
+    font-size: 18px;
+    text-align: right;
+}
